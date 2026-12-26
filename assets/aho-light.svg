@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="873" height="140" viewBox="-10 -18 873 140" role="img" aria-label="Aho">
+  <title>Aho</title>
+  <g fill="#101010">
+    <path fill-rule="evenodd" d="M0 100 37 0H76L110 91V0H138V30C143 24 151 20 161 20 180 20 190 31 190 50V100H162V57C162 48 158 44 151 44 142 44 138 50 138 60V100H82L76 82H36L30 100ZM44 58H68L56 24Z"/>
+    <path fill-rule="evenodd" d="M278 60a42 42 0 1 0-84 0 42 42 0 1 0 84 0"/>
+    <circle cx="236" cy="60" r="20" fill="#ff4b26"/>
+    <circle cx="323" cy="60" r="28.5" stroke="#101010" stroke-width="19" fill="none"/>
+    <circle cx="410" cy="60" r="24.75" stroke="#101010" stroke-width="16.5" fill="none"/>
+    <circle cx="497" cy="60" r="21" stroke="#101010" stroke-width="14" fill="none"/>
+    <circle cx="584" cy="60" r="17.25" stroke="#101010" stroke-width="11.5" fill="none"/>
+    <circle cx="671" cy="60" r="13.5" stroke="#101010" stroke-width="9" fill="none"/>
+    <circle cx="758" cy="60" r="9.75" stroke="#101010" stroke-width="6.5" fill="none"/>
+    <circle cx="845" cy="60" r="6" stroke="#101010" stroke-width="4" fill="none"/>
+  </g>
+</svg>
